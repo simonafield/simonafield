@@ -72,6 +72,23 @@
 	</div>
 </div>
 
+# Identities
+
+<div class="categories">
+      <div class="category">
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/pZJYyk4.png" alt="Pansexual"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/mtHAEL4.png" alt="Bisexual"></a>
+      </div>
+      <div class="category">
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/hGPJYLF.png" alt="She/Her (Trans)"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.ibb.co/fGQQS22c/Trans-Woman.png" alt="Trans Woman"></a>
+      </div>
+      <div class="category">
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/MUYNhfy.png" alt="They/Them (Nonbinary)"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.ibb.co/d0mjXzMj/Nonbinary.png" alt="Nonbinary"></a>
+      </div>
+</div>
+
 # Fun Stuff
 
 <div align="left">
