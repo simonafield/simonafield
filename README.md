@@ -74,7 +74,12 @@
 
 # Identities
 
+
 <div class="categories">
+      <div class="category">
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/kHBaXec.png" alt="Introvert"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/RDt6LqI.png" alt="Cancer"></a>
+	</div>
       <div class="category">
             <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/pZJYyk4.png" alt="Pansexual"></a>
             <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/mtHAEL4.png" alt="Bisexual"></a>
@@ -87,6 +92,32 @@
             <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/MUYNhfy.png" alt="They/Them (Nonbinary)"></a>
             <a href="https://idbuttons.neocities.org/database"><img src="https://i.ibb.co/d0mjXzMj/Nonbinary.png" alt="Nonbinary"></a>
       </div>
+      <div class="category">
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/WFpPzZn.png" alt="Student"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/r8v91MH.png" alt="Minecraft"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/0CD2sOu.png" alt="Coffee"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/lK49NBA.png" alt="Dark Ambience music"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/jC5Du6O.png" alt="Disco music"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/xRQQ7rT.png" alt="EDM (Electronic Dance Music)"></a>
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/LDkMPPP.png" alt="Synthwave (Wireframe sunset)"></a>
+      </div>
+      <div class="category">
+            <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/tO1rcHb.png" alt="Mac OS"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/4WRtIX1.png" alt="PC"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/KGrwaQg.png" alt="Xbox (Xbox logo)"></a>
+	</div>
+      <div class="category">
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/0ElGPSd.png" alt="Allergies (Awareness ribbon)"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/tkzlTDu.png" alt="Sensitive (Neurodiversity inifinity)"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/Y7MOfeL.png" alt="Neurodivergent"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/G8AyR6r.png" alt="Autistic"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/XnaLQeW.png" alt="GAD"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/2VtxnMX.png" alt="Anxiety"></a>
+	</div>
+      <div class="category">
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/NlmYDAS.png" alt="American"></a>
+	      <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/BS4vqBB.png" alt="British"></a>
+	</div>
 </div>
 
 # Fun Stuff
