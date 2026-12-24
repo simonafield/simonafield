@@ -194,3 +194,16 @@
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/pkY2oAO.png" alt="Webcore"></a>
     </div>
 </div>
+
+# Links
+
+- <a href="/r/lfm"><img src="https://i.imgur.com/k0caYmA.png" alt="Last.fm"></a>
+- <a href="/r/bandcamp"><img src="https://i.imgur.com/u4jArHO.png" alt="Bandcamp"></a>
+- <a href="/r/discord"><img src="https://i.imgur.com/3B15OeM.png" alt="Discord"></a>
+- <a href="/r/gh"><img src="https://i.imgur.com/xgrjPS4.png" alt="GitHub"></a>
+- <a href="/r/instagram"><img src="https://i.imgur.com/o4KdtaP.png" alt="Instagram"></a>
+- <a href="/r/pronouns"><img src="https://i.imgur.com/gwP4usG.png" alt="Pronouns.pg"></a>
+- <a href="/r/pronouny"><img src="https://i.imgur.com/yI8DMou.png" alt="Pronouny"></a>
+- <a href="/r/reddit"><img src="https://i.imgur.com/duYBWO2.png" alt="Reddit"></a>
+- <a href="/r/scratch"><img src="https://i.imgur.com/DdyF2jv.png" alt="Scratch"></a>
+- <a href="/r/spotify"><img src="https://i.imgur.com/vXF1FGt.png" alt="Spotify"></a>
