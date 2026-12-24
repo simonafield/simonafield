@@ -177,10 +177,3 @@
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/pkY2oAO.png" alt="Webcore"></a>
     </div>
 </div>
-
-# Fun Stuff
-
-<div align="left">
-    <img src="https://lastfm-profile-readme.vercel.app/api/ncserver?&isRounded=true&displayName=true"
-    style="height: 100px;">
-</div>
