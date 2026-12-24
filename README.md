@@ -74,11 +74,16 @@
 
 # Identities
 
+<img src="https://i.imgur.com/S3J5uo7.png" alt="Badges">
+
+<br>
 
 <div class="categories">
     <div class="category">
-        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/kHBaXec.png" alt="Introvert"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/RDt6LqI.png" alt="Cancer"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/kHBaXec.png" alt="Introvert"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/KMlmzQi.png" alt="Extrovert"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/kcbWnDp.png" alt="Ambivert"></a>
     </div>
     <div class="category">
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/pZJYyk4.png" alt="Pansexual"></a>
@@ -125,12 +130,22 @@
     <!---->
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/lDDMyE5.png" alt="The Three-Body Problem"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/DjxOmUH.png" alt="Doctor Who"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/FRfJxsw.png" alt="Stranger Things"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/Pl6YAjt.png" alt="Percy Jackson"></a>
     <!---->
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/ZkgdON0.png" alt="Hello Kitty"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/xOWW58x.png" alt="Minecraft"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/wBaHyU5.png" alt="Pixar"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/8GgdVkW.png" alt="Pokémon"></a>
     <!---->
+    </div>
+    <!--Fandoms & Interests (cont'd)-->
+    <div class="category">
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/aztDHRy.png" alt="Books"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/TccxgTC.png" alt="Fiction"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/PlxuTTv.gif" alt="Nature"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/tw5SNNe.png" alt="Science"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/6uThYLh.png" alt="Theatre"></a>
     </div>
     <!--Fandoms & Interests (cont'd)-->
     <div class="category">
@@ -166,6 +181,8 @@
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/WFpPzZn.png" alt="Student"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/27AZD8S.png" alt="College Student"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/4rrDkFi.png" alt="Programmer"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/D59sJi1.png" alt="Coder"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/ydv0bKr.png" alt="Vocalist"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/ncn0jvH.png" alt="Coffee Lover"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/VMzaTHb.png" alt="Space Lover"></a>
     </div>
