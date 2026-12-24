@@ -141,14 +141,6 @@
     </div>
     <!--Fandoms & Interests (cont'd)-->
     <div class="category">
-        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/aztDHRy.png" alt="Books"></a>
-        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/TccxgTC.png" alt="Fiction"></a>
-        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/PlxuTTv.gif" alt="Nature"></a>
-        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/tw5SNNe.png" alt="Science"></a>
-        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/6uThYLh.png" alt="Theatre"></a>
-    </div>
-    <!--Fandoms & Interests (cont'd)-->
-    <div class="category">
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/oMnM8EA.png" alt="C"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/ePIGi03.png" alt="C++"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/b6arHJW.png" alt="C Sharp"></a>
@@ -187,6 +179,12 @@
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/VMzaTHb.png" alt="Space Lover"></a>
     </div>
     <div class="category">
+    <!--Fandoms & Interests (cont'd)-->
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/aztDHRy.png" alt="Books"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/TccxgTC.png" alt="Fiction"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/PlxuTTv.gif" alt="Nature"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/tw5SNNe.png" alt="Science"></a>
+        <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/6uThYLh.png" alt="Theatre"></a>
     <!--Aesthetics/Subcultures-->
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/zwkSD6b.png" alt="Colorful!"></a>
         <a href="https://idbuttons.neocities.org/database"><img src="https://i.imgur.com/qGabqd5.png" alt="Cottagecore"></a>
