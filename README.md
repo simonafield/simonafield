@@ -205,3 +205,4 @@
 - <a href="/r/reddit"><img src="https://i.imgur.com/duYBWO2.png" alt="Reddit"></a>
 - <a href="/r/scratch"><img src="https://i.imgur.com/DdyF2jv.png" alt="Scratch"></a>
 - <a href="/r/spotify"><img src="https://i.imgur.com/vXF1FGt.png" alt="Spotify"></a>
+- <a href="/r/steam"><img src="https://i.imgur.com/Gaq8bW1.png" alt="Steam"></a>
